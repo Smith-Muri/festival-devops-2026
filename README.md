@@ -1,4 +1,32 @@
 \# Festival DevOps
 
-Proyecto desarrollado para la actividad de Git y GitHub.
+
+
+\## Tecnologías
+
+
+
+\- HTML
+
+\- CSS
+
+\- Python
+
+\- Flask
+
+\- Docker
+
+\- Docker Compose
+
+\- Git
+
+\- GitHub
+
+
+
+\## Descripción
+
+
+
+Proyecto desarrollado para la actividad de DevOps.
 
